@@ -1,0 +1,22 @@
+.tabs {
+  display: flex;
+  justify-content: center;
+  background: var(--panel-bg);
+  padding: 0.5rem;
+  gap: 1rem;
+}
+
+.tabs button {
+  padding: 0.5rem 1rem;
+  border: none;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #3e3e3e;
+  color: white;
+  transition: 0.3s;
+}
+
+.tabs button.active {
+  background-color: #4caf50;
+}

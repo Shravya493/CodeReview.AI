@@ -1,0 +1,21 @@
+:root {
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: var(--bg-color);
+}
+
+h1, h2 {
+  font-family: "Fira Code", monospace;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
